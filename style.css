@@ -1,7 +1,32 @@
-main{
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.main {
     background-image: url(assets/images/bg.jpg);
-    height: 80vh;
+    height: 95vh;
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
+    position: relative;
+}
+
+.main .cover {
+    height: 95vh;
+    width: 100%;
+    opacity: 0.55;
+    background-color: black;
+    position: absolute;
+    top: 0;
+}
+
+nav {
+    margin: auto;
+    height: 60px;
+    max-width: 75vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
 }
